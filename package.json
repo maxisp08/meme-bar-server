@@ -1,0 +1,16 @@
+{
+  "name": "meme-bar-server",
+  "version": "1.0.0",
+  "description": "Vermittlungs-Server für Meme Bar: Räume mit Code, leitet Nachrichten weiter",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
